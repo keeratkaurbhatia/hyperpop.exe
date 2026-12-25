@@ -16,7 +16,9 @@ No gen AI, no prompt-a-song black boxes—just `librosa`, `numpy`, and late-nigh
 The `.ipynb` is committed in the repo. GitHub just refuses to render it because it's too big. Rather than making you download it, the charts below show what the script actually did to the audio.
 
 ## demo
-Put on headphones and play [`demo/vesti-la-giubba-hyperpop.wav`](demo/vesti-la-giubba-hyperpop.wav).
+https://github.com/user-attachments/assets/2f814ab0-36d3-4d11-a56b-a77a1774211c
+
+*(raw lossless file: [`demo/vesti-la-giubba-hyperpop.wav`](demo/vesti-la-giubba-hyperpop.wav))*
 
 ## the pipeline
 

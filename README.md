@@ -18,7 +18,7 @@ The `.ipynb` is committed in the repo. GitHub just refuses to render it because 
 ## demo
 https://github.com/user-attachments/assets/2f814ab0-36d3-4d11-a56b-a77a1774211c
 
-*(raw lossless file: [`demo/vesti-la-giubba-hyperpop.wav`](demo/vesti-la-giubba-hyperpop.wav))*
+*(raw lossless file: [`demo/vesti-la-giubba-hyperpop.wav`](demo/vesti-la-giubba-hyperpop.wav) — yes, this is Enrico Caruso crying over his unfaithful wife, now with stutter glitches and a 140 Hz shelf.)*
 
 ## the pipeline
 

@@ -10,15 +10,12 @@
 ## why this exists
 Main project failed its run after 5–6 hours, sleep was already gone, and a Y2K PinkPantheress playlist was stuck looping in Opera. So I built this instead of going to bed.
 
-No gen AI, no prompt-a-song black boxes—just `librosa`, `numpy`, and late-night DSP.
-
-## the notebook situation
-The `.ipynb` is committed in the repo. GitHub just refuses to render it because it's too big. Rather than making you download it, the charts below show what the script actually did to the audio.
+No gen AI, no prompt-a-song black boxes. Just `librosa`, `numpy`, and late-night DSP.
 
 ## demo
 https://github.com/user-attachments/assets/2f814ab0-36d3-4d11-a56b-a77a1774211c
 
-*(raw lossless file: [`demo/vesti-la-giubba-hyperpop.wav`](demo/vesti-la-giubba-hyperpop.wav) — yes, this is Enrico Caruso crying over his unfaithful wife, now with stutter glitches and a 140 Hz shelf.)*
+*(raw lossless file: [`demo/vesti-la-giubba-hyperpop.wav`](demo/vesti-la-giubba-hyperpop.wav): yes, this is Enrico Caruso crying over his unfaithful wife, now with stutter glitches and a 140 Hz shelf.)*
 
 ## the pipeline
 
@@ -67,6 +64,3 @@ The source recording used for the demo is in the **Public Domain** (free of know
 * **Performer:** Enrico Caruso (recorded March 17, 1907)
 * **Source:** [`Vesti_La_Giubba.ogg`](https://commons.wikimedia.org/wiki/File:Vesti_La_Giubba.ogg) via Wikimedia Commons (originally from [Internet Archive](https://archive.org/download/Caruso_part1/Caruso-IPagliacci-VestiLaGiubbaMarch171907a.mp3))
 * **License:** Public Domain (`PD-old` / `CC-PD-Mark`) — modified via pitch shifting, time stretching, glitch gating, EQ, and compression.
-
----
-*built with `librosa`, `numpy`, `matplotlib`, a Y2K PinkPantheress playlist in Opera, and zero energy left.*
